@@ -1,0 +1,8 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC0610.lean ===
+'FermiVariety.cross_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermiVariety.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermiVariety.exclude_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FermiVariety.area_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc0610.py) ===
+PASS  planar area, affine separation, Schur elimination, scale comparisons
